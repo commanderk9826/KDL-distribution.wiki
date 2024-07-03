@@ -19,10 +19,8 @@
 
 # 기타
 
-6. [서버 구축 가이드](https://www.notion.so/67b871421db74004bcf44a8f528098db?pvs=21)
+6. [서버 구축 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/서버-구축-가이드)
 
 7. [로그 프로토콜](https://github.com/commanderk9826/KDL-distribution/wiki/로그-프로토콜)
 
-8. [웹 활용 가이드](https://www.notion.so/dc5179c3d6d14a60be066aa80ecabb58?pvs=21)
-
-9. [패치노트](https://www.notion.so/7b9e7325070649a38125d86c2dd41569?pvs=21)
+8. [웹 활용 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/웹-활용-가이드)
