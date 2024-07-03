@@ -1,11 +1,27 @@
-모노리스의 사용 가이드입니다.
+KDL의 사용가이드입니다.
 
-사용하면서 문제가 있거나 궁금한 내용은 [Discussions](https://github.com/luftaquila/monolith/discussions) 탭에 Q&A로 올리면 됩니다.
+### 데이터로거
 
-[TMA‐1 기능 및 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
-[TMA‐1 DIY 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-DIY-%EA%B0%80%EC%9D%B4%EB%93%9C)
-[TMA‐1 설정 도구 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EC%84%A4%EC%A0%95-%EB%8F%84%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
-[TMA‐2 서버 구축 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%902-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
-[TMA‐2 클라이언트 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%902-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
-[TMA‐3 데이터 분석 도구 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%903-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EB%8F%84%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
-[로그 프로토콜](https://github.com/luftaquila/monolith/wiki/%EB%A1%9C%EA%B7%B8-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)
+1. [KDL 가이드](https://www.notion.so/KDL-ver2-1-a46dae440b7b402192eea07ed1027bd1?pvs=21)
+
+2. [PCB 가이드](https://www.notion.so/PCB-ver2-1-9dd148ed03004faf8ee3f594dc223abb?pvs=21)
+
+3. [ESP32 가이드](https://www.notion.so/ESP32-f3a74d3ccc4b4b80b2ea537c319ed360?pvs=21)
+
+### 텔레메트리 모니터
+
+4. [클라이언트 사용 가이드](https://www.notion.so/5218530725aa4803b2db4608feba5808?pvs=21)
+
+### 데이터 분석 도구
+
+5. [데이터 분석 도구 가이드](https://www.notion.so/b493a00f0139498b8554d5fd180b11f0?pvs=21)
+
+### 기타
+
+6. [서버 구축 가이드](https://www.notion.so/67b871421db74004bcf44a8f528098db?pvs=21)
+
+7. [로그 프로토콜](https://github.com/commanderk9826/KDL-distribution/wiki/로그-프로토콜)
+
+8. [웹 활용 가이드](https://www.notion.so/dc5179c3d6d14a60be066aa80ecabb58?pvs=21)
+
+9. [패치노트](https://www.notion.so/7b9e7325070649a38125d86c2dd41569?pvs=21)
