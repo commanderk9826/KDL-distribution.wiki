@@ -190,7 +190,7 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 
 ![7-12.png](https://www.commanderk.site/assets/readme/7-12.png)
 
-![7-13.png](https://www.commanderk.site/assets/readme/7-13.png)
+![7-13.jpeg](https://www.commanderk.site/assets/readme/7-13.jpeg)
 
 ---
 | 1 | 5V |
