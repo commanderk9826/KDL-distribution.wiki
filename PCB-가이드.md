@@ -1,9 +1,9 @@
-**설계도**
+## 설계도
 
-## 1. PCB
+### 1. PCB
 [hardware(KDL).zip](https://github.com/commanderk9826/KDL-distribution/blob/main/device/hardware/hardware(KDL).zip)
 
-**제작**
+## 제작
 
 [gerber.zip](https://github.com/commanderk9826/KDL-distribution/blob/main/device/hardware/gerber.zip)
 
@@ -13,16 +13,16 @@ PCB 업체에 샘플 PCB를 주문합니다.
 
 >참고) 최소5장 단위로 구매 가능하고, PCB 색상만 골라서 주문하면 됨.
 
-**기판 둘러보기**
+## 기판 둘러보기
 ![6-1.png](https://www.commanderk.site/assets/readme/6-1.png)
 
 ![6-2.png](https://www.commanderk.site/assets/readme/6-2.png)
 
-## 2. BOM (Bill of Materials)
+### 2. BOM (Bill of Materials)
 
 데이터로거 기판에 사용되는 부품 목록입니다.
 
-### 2-0. BOM 리스트
+#### 2-0. BOM 리스트
 
 필요한 모든 부품들을 담아놓은 BOM 리스트입니다.
 
@@ -33,7 +33,7 @@ PCB 업체에 샘플 PCB를 주문합니다.
     
     [devicemart.xlsx](https://github.com/commanderk9826/KDL-distribution/blob/main/device/hardware/devicemart.xlsx)
     
-
+---
 | 항목 | 판매처 | 링크 |
 | --- | --- | --- |
 | PCB | JLPCB | https://jlcpcb.com |
@@ -42,10 +42,8 @@ PCB 업체에 샘플 PCB를 주문합니다.
 | 여러부품 | 디바이스마트 | [devicemart.xlsx](https://github.com/commanderk9826/KDL-distribution/blob/main/device/hardware/devicemart.xlsx) |
 | 아두이노 3A 강하형 MP1584EN 초소형 DC-DC 스텝 다운 가변 모듈 | 알파마이크로 | https://smartstore.naver.com/misoparts/products/5356716694 |
 
-**2-1. 필수부품**
-
+#### 2-1. 필수부품
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | PCB | - | 1 | JLPCB |  |
@@ -72,10 +70,8 @@ PCB 업체에 샘플 PCB를 주문합니다.
 
 >STM32 개발보드 또한 SD카드 슬롯이 위쪽을 향하도록 장착합니다.
 
-**2-2. Telemetry 영역**
-
+#### 2-2. Telemetry 영역
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | NodeMCU-32S Lua WiFi - ESP32 개발보드(USB-C)  | U4 | 1 | 엘레파츠 | 기왕 사는거 C타입으로 구매합니다.알리에서는 ESP32 CP2102 TYPE-C 옵션을 선택해야 합니다.PCB 모서리에 마운팅 홀이 없는 제품입니다.ESP32-devkit 등 비슷한 제품이 많으니 주의합니다. |
@@ -84,10 +80,8 @@ PCB 업체에 샘플 PCB를 주문합니다.
 
 >ESP32 개발보드는 USB 단자가 위쪽을 향하도록 방향에 유의하여 장착합니다. `C1` 커패시터 또한 datasheet를 참고하여 극성에 유의합니다.
 
-**2-3. CAN 영역**
-
+#### 2-3. CAN 영역
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | SN65HVD1050DR CAN Transceiver 모듈 | U7 | 1 | 디바이스마트 | datasheet상 TXD가 오른쪽 하단 |
@@ -98,20 +92,15 @@ PCB 업체에 샘플 PCB를 주문합니다.
 
 CAN 트랜시버는 칩셋이 있는 쪽이 기판 아랫면을 향하도록 장착합니다. 
 
-**2-4. DIGITAL 영역**
-
+#### 2-4. DIGITAL 영역
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | 2N3904 범용 NPN 트랜지스터 | Q1, Q2 | 2 | 엘레파츠 | 핀 피치가 1.27mm이 아니라 2.54mm인 Wide TO-92 풋프린트입니다. |
 | RES SMD 1K OHM 1% 1/4W 1206 (CRCW12061K00FKEA) | R3-R6 | 4 | 디바이스마트 |  |
 
-**2-5. ANALOG 영역**(직접 자신의 차량에 맞게 저항값을 계산하여 장착합니다)
-
-
+#### 2-5. ANALOG 영역(직접 자신의 차량에 맞게 저항값을 계산하여 장착합니다)
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | RES SMD 470 OHM 1% 1/4W 1206 (CRCW1206470RFKEA) | R13, R15 | 2 | 디바이스마트 |  |
@@ -121,10 +110,8 @@ CAN 트랜시버는 칩셋이 있는 쪽이 기판 아랫면을 향하도록 장
 
 >`최대 입력 전압 * (짝수 번호 저항값) / (홀수 번호 저항값 + 짝수 번호 저항값) = 3.3` 이 되도록 하면 됩니다.
 
-**2-6. ACCELEROMETER 영역**
-
+#### 2-6. ACCELEROMETER 영역
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | ADXL345 가속도센서 모듈[SZH-EK054] | U6 | 1 | 디바이스마트 | 길쭉하고 양쪽에 핀이 달린 모듈을 사야 합니다.
@@ -133,20 +120,16 @@ CAN 트랜시버는 칩셋이 있는 쪽이 기판 아랫면을 향하도록 장
 
 >가속도 센서는 기판에 적힌 핀 이름과 센서에 적힌 핀 이름이 일치하도록 방향에 유의하여 장착합니다.
 
-**2-7. GPS 영역**
-
+#### 2-7. GPS 영역
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | NEO-7M GPS 모듈 | U2 | 1 | 디바이스마트 | 모듈 아랫면에 안테나가 부착된 제품은 사용할 수 없습니다. 기본 제공되는 외장 안테나는 사용하지 않습니다. |
 | GNSS/GPS 안테나 1M(외장/SMA/차량용)[SZH-GANT01] | - | 1 | 디바이스마트 | 모듈의 기본 안테나 대신 사용하는 외장 안테나입니다. |
 | SMA to uFL/u.FL/IPX/IPEX RF Adapter Cable [ada-851] | - | 1 | 디바이스마트 | 모듈의 기본 안테나 대신 외장 안테나를 사용하기 위한 케이블입니다. |
 
-**2-8. 기타**
-
+#### 2-8. 기타
 ---
-
 | 부품명 | 번호 | 수량 | 가격 및 구매처 | 비고 |
 | --- | --- | --- | --- | --- |
 | 120ohm resistor(종단저항)  | - | 2 | 엘레파츠 | CAN 실습시 사용되는 종단저항용 |
