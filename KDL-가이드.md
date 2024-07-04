@@ -1,5 +1,5 @@
 ## 0. Specification
-![7-1.jpeg](https://www.commanderk.site/assets/readme/7-1.jpeg)
+<img src='https://www.commanderk.site/assets/readme/7-1.jpeg' style='width: 400px'>
 
 ### Electrical Characteristics
 ---
@@ -13,12 +13,11 @@
 ESP32 C타입 USB단자나, MCU의 8핀 USB단자를 통해 데이터 로거 전체에 전원을 공급 가능.단, USB 단자로 전원 공급 중 장비가 오동작한다면, 전류가 부족한 것이니 VIN 단자를 통해 Power Supply로 전원을 공급해야 합니다.
 
 ### Mechanical Characteristics
+<img src='https://www.commanderk.site/assets/readme/7-2.png' style='width: 400px'>
 
-![7-2.png](https://www.commanderk.site/assets/readme/7-2.png)
+<img src='https://www.commanderk.site/assets/readme/7-3.png' style='width: 400px'>
 
-![7-3.png](https://www.commanderk.site/assets/readme/7-3.png)
-
-![7-4.png](https://www.commanderk.site/assets/readme/7-4.png)
+<img src='https://www.commanderk.site/assets/readme/7-4.png' style='width: 400px'>
 
 ## 1. 기능
 
@@ -26,7 +25,7 @@ ESP32 C타입 USB단자나, MCU의 8핀 USB단자를 통해 데이터 로거 전
 
 STM32F4 개발보드 상단의 SD 카드 슬롯을 사용하여, Micro SD 카드에 모든 로그를 기록함.
 
-![7-5.jpeg](https://www.commanderk.site/assets/readme/7-5.jpeg)
+<img src='https://www.commanderk.site/assets/readme/7-5.jpeg' style='width: 300px'>
 
 SD 카드를 정상적으로 인식한 경우 SD_LED가 켜지며, SD카드가 분리되거나 고장난 경우 꺼집니다.
 
@@ -137,9 +136,9 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 - Mate: 5557-12R
 - Mate Terminal: 5556T
 
-![7-6.png](https://www.commanderk.site/assets/readme/7-6.png)
+<img src='https://www.commanderk.site/assets/readme/7-6.png' style='width: 150px'>
 
-![7-7.png](https://www.commanderk.site/assets/readme/7-7.png)
+<img src='https://www.commanderk.site/assets/readme/7-7.png' style='width: 150px'>
 
 | VBUS | DIN0 | AIN0 | U_TX(F407_PC6) | SDA(F407_PB7) | CANH |
 | --- | --- | --- | --- | --- | --- |
@@ -152,9 +151,9 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 - Connector: SMW200-03(커넥터 3핀)
 - Terminal: YST200
 
-![7-8.png](https://www.commanderk.site/assets/readme/7-8.png)
+<img src='https://www.commanderk.site/assets/readme/7-8.png' style='width: 150px'>
 
-![7-9.png](https://www.commanderk.site/assets/readme/7-9.png)
+<img src='https://www.commanderk.site/assets/readme/7-9.png' style='width: 75px'>
 
 | 1 | U_TX_DEBUG(F407_PA9) |
 | --- | --- |
@@ -168,9 +167,9 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 - Connector: B4B-XH-A(커넥터 4핀)
 - Terminal: SXH-001T-P0.6N
 
-![7-10.png](https://www.commanderk.site/assets/readme/7-10.png)
+<img src='https://www.commanderk.site/assets/readme/7-10.png' style='width: 150px'>
 
-![7-11.png](https://www.commanderk.site/assets/readme/7-11.png)
+<img src='https://www.commanderk.site/assets/readme/7-11.png' style='width: 75px'>
 
 | 1 | IO1(F407_PD2) |
 | --- | --- |
@@ -185,9 +184,9 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 - Connector: SMW200-02(커넥터 2핀)
 - Terminal: YST200
 
-![7-12.png](https://www.commanderk.site/assets/readme/7-12.png)
+<img src='https://www.commanderk.site/assets/readme/7-12.png' style='width: 150px'>
 
-![7-13.jpeg](https://www.commanderk.site/assets/readme/7-13.jpeg)
+<img src='https://www.commanderk.site/assets/readme/7-13.jpeg' style='width: 75px'>
 
 | 1 | 5V |
 | --- | --- |
