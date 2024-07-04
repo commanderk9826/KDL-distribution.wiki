@@ -141,7 +141,6 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 
 ![7-7.png](https://www.commanderk.site/assets/readme/7-7.png)
 
----
 | VBUS | DIN0 | AIN0 | U_TX(F407_PC6) | SDA(F407_PB7) | CANH |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 |
@@ -157,7 +156,6 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 
 ![7-9.png](https://www.commanderk.site/assets/readme/7-9.png)
 
----
 | 1 | U_TX_DEBUG(F407_PA9) |
 | --- | --- |
 | 2 | U_RX_DEBUG(F407_PA10) |
@@ -170,11 +168,10 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 - Connector: B4B-XH-A(커넥터 4핀)
 - Terminal: SXH-001T-P0.6N
 
-![7-10.png](https://www.commanderk.site/assets/readme/7-7.png)
+![7-10.png](https://www.commanderk.site/assets/readme/7-10.png)
 
-![7-11.png](https://www.commanderk.site/assets/readme/7-7.png)
+![7-11.png](https://www.commanderk.site/assets/readme/7-11.png)
 
----
 | 1 | IO1(F407_PD2) |
 | --- | --- |
 | 2 | IO2(F407_PD3) |
@@ -192,7 +189,6 @@ GPS 위치 정보를 100ms마다 수신하고 기록함. GPS 모듈로부터 수
 
 ![7-13.jpeg](https://www.commanderk.site/assets/readme/7-13.jpeg)
 
----
 | 1 | 5V |
 | --- | --- |
 | 2 | GND |
