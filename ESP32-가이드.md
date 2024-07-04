@@ -25,12 +25,12 @@ Library Manager에서 설치진행하면 됩니다.
 # 4. Parameter Setting
 
 - **Board/Seiral Port Settings**
-    
-    ![5-1.jpeg](https://www.commanderk.site/assets/readme/5-1.jpeg)
+
+    <img src='https://www.commanderk.site/assets/readme/5-1.jpeg' style='width:400px'>
     
 - **Tools Setting**
-    
-    ![5-2.png](https://www.commanderk.site/assets/readme/5-2.png)
+
+    <img src='https://www.commanderk.site/assets/readme/5-2.png' style='width:400px'>
     
 
 # 5. Code Review
@@ -55,4 +55,4 @@ Library Manager에서 설치진행하면 됩니다.
 
 - **Uploading Success Terminal**
     
-    ![5-3.png](https://www.commanderk.site/assets/readme/5-3.png)
+    <img src='https://www.commanderk.site/assets/readme/5-3.png' style='width:400px'>
