@@ -57,4 +57,4 @@ Library Manager에서 설치진행하면 됩니다.
 
 - **Uploading Success Terminal**
     
-    <img src='https://www.commanderk.site/assets/readme/5-3.jpeg' width="400px" height="200px"> 
+    <img src='https://www.commanderk.site/assets/readme/5-3.jpeg' width="500px" height="200px"> 
