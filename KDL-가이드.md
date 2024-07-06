@@ -13,11 +13,12 @@
 ESP32 C타입 USB단자나, MCU의 8핀 USB단자를 통해 데이터 로거 전체에 전원을 공급 가능.단, USB 단자로 전원 공급 중 장비가 오동작한다면, 전류가 부족한 것이니 VIN 단자를 통해 Power Supply로 전원을 공급해야 합니다.
 
 ### Mechanical Characteristics
-<img src='https://www.commanderk.site/assets/readme/7-2.png' width="475px" height="250px">
+<img src='https://www.commanderk.site/assets/readme/7-2.png' width="475px" height="250px">  
 
-<img src='https://www.commanderk.site/assets/readme/7-3.png' width="475px" height="250px">
+<img src='https://www.commanderk.site/assets/readme/7-3.png' width="475px" height="250px">  
 
-<img src='https://www.commanderk.site/assets/readme/7-4.png' width="300px" height="280px">
+<img src='https://www.commanderk.site/assets/readme/7-4.png' width="300px" height="280px">  
+
 
 ## 1. 기능
 
