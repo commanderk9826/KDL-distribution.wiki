@@ -15,7 +15,7 @@ ESP32 C타입 USB단자나, MCU의 8핀 USB단자를 통해 데이터 로거 전
 ### Mechanical Characteristics
 <img src='https://www.commanderk.site/assets/readme/7-2.png' width="475px" height="250px">
 
-<img src='https://www.commanderk.site/assets/readme/7-3.png' width="475px" height="250px">
+<img src='https://www.commanderk.site/assets/readme/7-3.png' width="475px" height="250px"/>
 
 <img src='https://www.commanderk.site/assets/readme/7-4.png' width="250px" height="190px">
 
@@ -25,7 +25,7 @@ ESP32 C타입 USB단자나, MCU의 8핀 USB단자를 통해 데이터 로거 전
 
 STM32F4 개발보드 상단의 SD 카드 슬롯을 사용하여, Micro SD 카드에 모든 로그를 기록함.
 
-<img src='https://www.commanderk.site/assets/readme/7-5.jpeg' style='width: 300px'>
+<img src='https://www.commanderk.site/assets/readme/7-5.jpeg' width="275px" height="275px">
 
 SD 카드를 정상적으로 인식한 경우 SD_LED가 켜지며, SD카드가 분리되거나 고장난 경우 꺼집니다.
 
