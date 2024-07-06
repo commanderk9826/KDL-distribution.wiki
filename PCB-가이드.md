@@ -14,9 +14,9 @@ PCB 업체에 샘플 PCB를 주문합니다.
 >참고) 최소5장 단위로 구매 가능하고, PCB 색상만 골라서 주문하면 됨.
 
 ## 기판 둘러보기
-<img src='https://www.commanderk.site/assets/readme/6-1.png' style='width:500px'>
+<img src='https://www.commanderk.site/assets/readme/6-1.png' width="475px" height="250px">  
 
-<img src='https://www.commanderk.site/assets/readme/6-2.png' style='width:500px'>
+<img src='https://www.commanderk.site/assets/readme/6-2.png' width="475px" height="250px">  
 
 ### 2. BOM (Bill of Materials)
 
