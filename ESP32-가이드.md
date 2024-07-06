@@ -25,12 +25,12 @@ Library Manager에서 설치진행하면 됩니다.
 # 4. Parameter Setting
 
 - **Board/Seiral Port Settings**
+    <img src='https://www.commanderk.site/assets/readme/5-1.jpeg' width="475px" height="250px">  
 
-    <img src='https://www.commanderk.site/assets/readme/5-1.jpeg' style='width:400px'>
+    
     
 - **Tools Setting**
-
-    <img src='https://www.commanderk.site/assets/readme/5-2.png' style='width:400px'>
+    <img src='https://www.commanderk.site/assets/readme/5-2.png' width="475px" height="250px"> 
     
 
 # 5. Code Review
