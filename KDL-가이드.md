@@ -17,7 +17,7 @@ ESP32 C타입 USB단자나, MCU의 8핀 USB단자를 통해 데이터 로거 전
 
 <img src='https://www.commanderk.site/assets/readme/7-3.png' width="475px" height="250px">  
 
-<img src='https://www.commanderk.site/assets/readme/7-4.png' width="300px" height="280px">  
+<img src='https://www.commanderk.site/assets/readme/7-4.png' width="225px" height="200px">  
 
 
 ## 1. 기능
