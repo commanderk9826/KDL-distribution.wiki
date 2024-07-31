@@ -25,4 +25,4 @@
 
 8. [웹 활용 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/웹-활용-가이드)
 
-9. [클라이언트 사용 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/클라이언트-사용-가이드)
+9. [클라이언트 사용 가이드(KUST배포용)](https://github.com/commanderk9826/KDL-distribution/wiki/클라이언트-사용-가이드)
