@@ -9,7 +9,7 @@
 
 
 # 텔레메트리 모니터
-4. [클라이언트 활용 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/클라이언트-사용-가이드)
+4. [클라이언트 활용 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/클라이언트-활용-가이드)
 
 
 # 데이터 분석 도구
@@ -24,3 +24,5 @@
 7. [로그 프로토콜](https://github.com/commanderk9826/KDL-distribution/wiki/로그-프로토콜)
 
 8. [웹 활용 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/웹-활용-가이드)
+
+9. [클라이언트 사용 가이드](https://github.com/commanderk9826/KDL-distribution/wiki/클라이언트-사용-가이드)
