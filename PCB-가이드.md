@@ -86,7 +86,7 @@ PCB 업체에 샘플 PCB를 주문합니다.
 | --- | --- | --- | --- | --- |
 | SN65HVD1050DR CAN Transceiver 모듈 | U7 | 1 | 디바이스마트 | datasheet상 TXD가 오른쪽 하단 |
 | CFS-0102MB(스위치) | S1 | 1 | 디바이스마트 |  |
-| CDSOT23-T24CAN(다이오드)  | CR1 | 1 | 디바이스마트 |  |
+| CDSOT23-T24(다이오드)  | CR1 | 1 | 디바이스마트 |  |
 | CAP TANT 0.1UF 35V 10% 1206 (293D104X9035A2TE3) | C6 | 1 | 디바이스마트 | CAN Transceiver용 RC필터 |
 | RES SMD 120 OHM 1% 1/4W 1206(CRCW1206120RFKEA) | R21 | 1 | 디바이스마트 |  |
 
